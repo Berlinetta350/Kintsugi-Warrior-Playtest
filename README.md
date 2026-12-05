@@ -15,7 +15,15 @@ and turn-based battles. Thanks for trying it!
      (the game isn't signed by a publisher yet).
    - If it asks to install Microsoft Visual C++ files, let it.
 
-**Controls:** WASD move, mouse look, Tab menu (party order), M map. Quit with **Alt+F4**.
+**Controls:**
+- **Explore:** WASD move, mouse look, hold **Left Shift** to run, hold **Left Ctrl** to crouch, Space to jump.
+  - Crouch in tall grass to hide; standing in it, enemies can still spot you.
+  - Climb ledges with a gold edge: Space to pull up, Left Ctrl to let go.
+- **Battle:** W/S choose, A/D target, Enter confirm; the mouse turns the camera and the wheel zooms.
+- **Menus:** Tab opens the menu (party order, settings), M the map.
+- Quit with **Alt+F4**.
+
+**Latest build:** each new release replaces the last; the link above always gets the newest.
 
 Needs a gaming graphics card from the last few years.
 
