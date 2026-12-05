@@ -19,6 +19,7 @@ and turn-based battles. Thanks for trying it!
 - **Explore:** WASD move, mouse look, hold **Left Shift** to run, hold **Left Ctrl** to crouch, Space to jump.
   - Crouch in tall grass to hide; standing in it, enemies can still spot you.
   - Climb ledges with a gold edge: Space to pull up, Left Ctrl to let go.
+  - Ladders: walk into one to climb on (or walk off the top above it), W/S to climb, Left Ctrl to let go.
 - **Battle:** W/S choose, A/D target, Enter confirm; the mouse turns the camera and the wheel zooms.
 - **Menus:** Tab opens the menu (party order, settings), M the map.
 - Quit with **Alt+F4**.
