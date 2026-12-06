@@ -18,11 +18,11 @@ and turn-based battles. Thanks for trying it!
 **Controls:**
 - **Explore:** WASD move, mouse look, hold **Left Shift** to run, hold **Left Ctrl** to crouch, Space to jump.
   - Crouch in tall grass to hide; standing in it, enemies can still spot you.
-  - Climb ledges with a gold edge: Space to pull up, Left Ctrl to let go.
+  - Climb ledges with a gold edge: Space to pull up, Space + A/D to hop to a ledge beside you, Left Ctrl to let go.
   - Ladders: walk into one to climb on (or walk off the top above it), W/S to climb, Left Ctrl to let go.
-- **Battle:** W/S choose, A/D target, Enter confirm; the mouse turns the camera and the wheel zooms.
-- **Menus:** Tab opens the menu (party order, settings), M the map.
-- Quit with **Alt+F4**.
+- **Battle:** click an enemy to target it and click a skill to use it, or W/S choose, A/D target, Enter confirm.
+  Hold the **right mouse button** to turn the camera, hold the **mouse wheel** to pan it, scroll to zoom.
+- **Menus:** Tab opens the menu (party order, settings, Exit Game), M the map. Menus work with the mouse too.
 
 **Latest build:** each new release replaces the last; the link above always gets the newest.
 
