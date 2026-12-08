@@ -1,7 +1,8 @@
 # Kintsugi Warrior — playtest
 
-An early test build of Kintsugi Warrior: one forest level with stealth, enemies
-and turn-based battles. Thanks for trying it!
+An early test build of Kintsugi Warrior: a 200 m conifer forest to sneak through,
+from the entrance in one corner to the exit in the other, with patrols, guards and
+turn-based battles. Thanks for trying it!
 
 ## How to play (Windows 10/11)
 
@@ -18,8 +19,7 @@ and turn-based battles. Thanks for trying it!
 **Controls:**
 - **Explore:** WASD move, mouse look, hold **Left Shift** to run, hold **Left Ctrl** to crouch, Space to jump.
   - Crouch in tall grass to hide; standing in it, enemies can still spot you.
-  - Climb ledges with a gold edge: Space to pull up, Space + A/D to hop to a ledge beside you, Left Ctrl to let go.
-  - Ladders: walk into one to climb on (or walk off the top above it), W/S to climb, Left Ctrl to let go.
+  - If an enemy spots you, a battle starts. Beaten enemies come back after 5 minutes.
 - **Battle:** click an enemy to target it and click a skill to use it, or W/S choose, A/D target, Enter confirm.
   Hold the **right mouse button** to turn the camera, hold the **mouse wheel** to pan it, scroll to zoom.
 - **Menus:** Tab opens the menu (party order, settings, Exit Game), M the map. Menus work with the mouse too.
