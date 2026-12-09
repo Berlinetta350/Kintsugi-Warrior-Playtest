@@ -17,7 +17,8 @@ turn-based battles. Thanks for trying it!
    - If it asks to install Microsoft Visual C++ files, let it.
 
 **Controls:**
-- **Explore:** WASD move, mouse look, hold **Left Shift** to run, hold **Left Ctrl** to crouch, Space to jump.
+- **Explore:** WASD move, mouse look, hold **Left Shift** to run, hold **C** to crouch, Space to jump.
+  - The exploring keys can be changed in Tab > Settings > Keybinds.
   - Crouch in tall grass to hide; standing in it, enemies can still spot you.
   - If an enemy spots you, a battle starts. Beaten enemies come back after 5 minutes.
 - **Battle:** click an enemy to target it and click a skill to use it, or W/S choose, A/D target, Enter confirm.
