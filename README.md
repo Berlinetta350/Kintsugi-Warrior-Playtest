@@ -23,7 +23,11 @@ turn-based battles. Thanks for trying it!
   - If an enemy spots you, a battle starts. Beaten enemies come back after 5 minutes.
 - **Battle:** click an enemy to target it and click a skill to use it, or W/S choose, A/D target, Enter confirm.
   Hold the **right mouse button** to turn the camera, hold the **mouse wheel** to pan it, scroll to zoom.
-- **Menus:** Tab opens the menu (party order, settings, Exit Game), M the map. Menus work with the mouse too.
+- **Menus:** Tab opens the menu (party, settings, Exit Game), M the map. Menus work with the mouse too.
+  - **Party:** Kintsugi starts alone; drag the others in from the reserve, drag portraits to rearrange them,
+    or drag someone back into the reserve. Each member's level and XP show under their stats.
+- **Levels:** winning a battle gives XP to everyone in the party who was standing when it began. Levels raise
+  stats and unlock new skills at levels 15, 25 and 35, and they are saved between sessions.
 
 **Latest build:** each new release replaces the last; the link above always gets the newest.
 
